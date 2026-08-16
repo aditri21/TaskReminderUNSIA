@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Task Reminder UNSIA | Adi Tri Mukti | 230401010146 | IF701 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/menu_dashboard" />
+    <item
+        android:id="@+id/nav_aktivitas"
+        android:icon="@drawable/ic_task"
+        android:title="@string/menu_aktivitas" />
+    <item
+        android:id="@+id/nav_pengaturan"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/menu_pengaturan" />
+</menu>

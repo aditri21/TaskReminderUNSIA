@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Task Reminder UNSIA - Palet MODE GELAP (Dark Mode)
+    Name : Adi Tri Mukti | NIM : 230401010146 | Kelas : IF701
+-->
+<resources>
+    <color name="app_background">#0E1621</color>
+    <color name="app_surface">#16202D</color>
+    <color name="app_surface_alt">#1E2B3B</color>
+    <color name="text_primary">#E8EEF6</color>
+    <color name="text_secondary">#9AAABE</color>
+    <color name="divider">#26364A</color>
+    <color name="unsia_navy_light">#5EA6E8</color>
+</resources>

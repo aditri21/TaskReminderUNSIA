@@ -1,0 +1,17 @@
+/*
+ * =====================================================================
+ *  APLIKASI    : Task Reminder UNSIA
+ *  Name        : Adi Tri Mukti
+ *  NIM         : 230401010146
+ *  Kelas       : IF701
+ *  Mata Kuliah : Pemrograman Bergerak - UAS Semester Genap 2025/2026
+ * =====================================================================
+ *  File ini adalah build script level project (root).
+ */
+plugins {
+    id 'com.android.application' version '8.2.2' apply false
+}
+
+tasks.register('clean', Delete) {
+    delete rootProject.buildDir
+}

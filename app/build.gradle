@@ -1,0 +1,92 @@
+/*
+ * =====================================================================
+ *  APLIKASI    : Task Reminder UNSIA
+ *  Name        : Adi Tri Mukti
+ *  NIM         : 230401010146
+ *  Kelas       : IF701
+ *  Mata Kuliah : Pemrograman Bergerak - UAS Semester Genap 2025/2026
+ * =====================================================================
+ *  Build script module :app
+ *  Berisi konfigurasi SDK dan seluruh dependency yang dipakai:
+ *    - Room Database        -> penyimpanan data aktivitas
+ *    - WorkManager          -> background task sinkronisasi
+ *    - Material Components  -> komponen UI
+ *    - Lifecycle / LiveData -> ViewModel & data reaktif
+ * =====================================================================
+ */
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'id.ac.unsia.taskreminder'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "id.ac.unsia.taskreminder"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        // Identitas pembuat aplikasi -> dibaca lewat BuildConfig
+        buildConfigField "String", "DEV_NAME", "\"Adi Tri Mukti\""
+        buildConfigField "String", "DEV_NIM", "\"230401010146\""
+        buildConfigField "String", "DEV_KELAS", "\"IF701\""
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments += ["room.schemaLocation": "$projectDir/schemas".toString()]
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+}
+
+dependencies {
+    // --- Komponen dasar AndroidX & Material ---
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.core:core:1.12.0'
+    implementation 'androidx.activity:activity:1.8.2'
+    implementation 'androidx.fragment:fragment:1.6.2'
+
+    // --- Room Database (penyimpanan lokal aktivitas) ---
+    implementation 'androidx.room:room-runtime:2.6.1'
+    annotationProcessor 'androidx.room:room-compiler:2.6.1'
+
+    // --- Lifecycle: ViewModel + LiveData ---
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-livedata:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-runtime:2.7.0'
+
+    // --- WorkManager: background task sinkronisasi data ---
+    implementation 'androidx.work:work-runtime:2.9.0'
+
+    // --- SwipeRefresh untuk refresh daftar aktivitas ---
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

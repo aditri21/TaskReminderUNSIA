@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Task Reminder UNSIA
+    Name : Adi Tri Mukti | NIM : 230401010146 | Kelas : IF701
+-->
+<resources>
+    <string-array name="kategori_aktivitas">
+        <item>Kuliah</item>
+        <item>Tugas</item>
+        <item>Pekerjaan</item>
+        <item>Pribadi</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <string-array name="prioritas_aktivitas">
+        <item>Rendah</item>
+        <item>Sedang</item>
+        <item>Tinggi</item>
+    </string-array>
+</resources>

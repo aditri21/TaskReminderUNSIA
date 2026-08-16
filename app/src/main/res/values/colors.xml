@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Task Reminder UNSIA
+    Name  : Adi Tri Mukti | NIM : 230401010146 | Kelas : IF701
+    Palet warna diambil dari logo resmi Universitas Siber Asia
+    (biru navy #144A7C dan kuning #FAD200).
+-->
+<resources>
+    <!-- Warna identitas UNSIA -->
+    <color name="unsia_navy">#144A7C</color>
+    <color name="unsia_navy_dark">#0E3559</color>
+    <color name="unsia_navy_light">#1E5F9E</color>
+    <color name="unsia_yellow">#FAD200</color>
+    <color name="unsia_yellow_dark">#D8B500</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Warna semantik mode terang (di-override pada values-night) -->
+    <color name="app_background">#F2F5FA</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="app_surface_alt">#E9EFF7</color>
+    <color name="text_primary">#12233A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="divider">#DCE4EF</color>
+
+    <!-- Warna status & prioritas -->
+    <color name="priority_high">#E53935</color>
+    <color name="priority_medium">#F59E0B</color>
+    <color name="priority_low">#2E9E5B</color>
+    <color name="status_done">#2E9E5B</color>
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_late">#E53935</color>
+    <color name="delete_red">#D32F2F</color>
+
+    <!-- Warna latar adaptive launcher icon -->
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

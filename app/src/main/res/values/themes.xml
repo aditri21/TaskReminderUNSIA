@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Task Reminder UNSIA
+    Name : Adi Tri Mukti | NIM : 230401010146 | Kelas : IF701
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.TaskReminderUNSIA" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/unsia_navy</item>
+        <item name="colorPrimaryVariant">@color/unsia_navy_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/unsia_yellow</item>
+        <item name="colorSecondaryVariant">@color/unsia_yellow_dark</item>
+        <item name="colorOnSecondary">@color/unsia_navy</item>
+        <item name="colorAccent">@color/unsia_navy</item>
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="colorSurface">@color/app_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:statusBarColor">@color/unsia_navy</item>
+        <item name="android:navigationBarColor">@color/app_surface</item>
+        <item name="materialAlertDialogTheme">@style/AlertDialog.UNSIA</item>
+    </style>
+
+    <!-- Tema khusus Splash Screen: full screen warna navy UNSIA -->
+    <style name="Theme.TaskReminderUNSIA.Splash">
+        <item name="android:statusBarColor">@color/unsia_navy</item>
+        <item name="android:navigationBarColor">@color/unsia_navy</item>
+        <item name="android:windowBackground">@color/unsia_navy</item>
+    </style>
+
+    <style name="AlertDialog.UNSIA" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="buttonBarPositiveButtonStyle">@style/AlertDialog.UNSIA.Button</item>
+        <item name="buttonBarNegativeButtonStyle">@style/AlertDialog.UNSIA.Button</item>
+    </style>
+
+    <style name="AlertDialog.UNSIA.Button" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/unsia_navy_light</item>
+    </style>
+
+    <!-- ================= STYLE KOMPONEN ================= -->
+    <style name="UnsiaCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">1dp</item>
+        <item name="cardBackgroundColor">@color/app_surface</item>
+        <item name="contentPadding">16dp</item>
+        <item name="rippleColor">@color/unsia_navy_light</item>
+    </style>
+
+    <style name="UnsiaToolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/unsia_navy</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="android:elevation">0dp</item>
+        <item name="navigationIconTint" tools:ignore="NewApi">@color/white</item>
+    </style>
+
+    <style name="TextSectionTitle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextCardTitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextCardSubtitle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="ButtonPrimaryUnsia" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/unsia_navy</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="ButtonDangerUnsia" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/delete_red</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="InputUnsia" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/unsia_navy_light</item>
+        <item name="hintTextColor">@color/unsia_navy_light</item>
+    </style>
+
+    <style name="InputUnsia.Dropdown" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/unsia_navy_light</item>
+        <item name="hintTextColor">@color/unsia_navy_light</item>
+    </style>
+
+</resources>

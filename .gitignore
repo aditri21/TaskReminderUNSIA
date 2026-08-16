@@ -1,0 +1,12 @@
+# Task Reminder UNSIA | Adi Tri Mukti | 230401010146 | IF701
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties

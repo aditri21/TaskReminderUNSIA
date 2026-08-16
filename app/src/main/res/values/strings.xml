@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Task Reminder UNSIA
+    Name : Adi Tri Mukti | NIM : 230401010146 | Kelas : IF701
+-->
+<resources>
+    <string name="app_name">Task Reminder UNSIA</string>
+    <string name="app_tagline">Kelola tugas harian dengan mudah</string>
+    <string name="university_name">Universitas Siber Asia</string>
+
+    <!-- Identitas pembuat -->
+    <string name="dev_name">Adi Tri Mukti</string>
+    <string name="dev_nim">230401010146</string>
+    <string name="dev_kelas">IF701</string>
+    <string name="dev_prodi">PJJ Informatika</string>
+    <string name="dev_matkul">Pemrograman Bergerak</string>
+    <string name="dev_signature">Dibuat oleh: Adi Tri Mukti (230401010146) — Kelas IF701</string>
+
+    <!-- Bottom navigation -->
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_aktivitas">Aktivitas</string>
+    <string name="menu_pengaturan">Pengaturan</string>
+
+    <!-- Dashboard -->
+    <string name="greeting_prefix">Selamat datang,</string>
+    <string name="dashboard_subtitle">Berikut ringkasan aktivitas harian Anda</string>
+    <string name="stat_total">Total</string>
+    <string name="stat_selesai">Selesai</string>
+    <string name="stat_tertunda">Tertunda</string>
+    <string name="stat_terlambat">Terlambat</string>
+    <string name="progress_title">Progres Penyelesaian</string>
+    <string name="menu_utama">Menu Utama</string>
+    <string name="menu_data_aktivitas">Data Aktivitas</string>
+    <string name="menu_data_aktivitas_desc">Lihat, tambah, ubah, dan hapus aktivitas</string>
+    <string name="menu_pengaturan_desc">Nama pengguna, notifikasi, dan tema aplikasi</string>
+    <string name="menu_tentang">Tentang</string>
+    <string name="menu_tentang_desc">Informasi aplikasi dan pembuat</string>
+    <string name="btn_background_task">Mulai Background Task</string>
+    <string name="today_agenda">Agenda Terdekat</string>
+    <string name="empty_agenda">Belum ada agenda terdekat.</string>
+
+    <!-- Data Aktivitas -->
+    <string name="title_data_aktivitas">Data Aktivitas</string>
+    <string name="hint_cari">Cari judul atau deskripsi aktivitas…</string>
+    <string name="filter_semua">Semua</string>
+    <string name="filter_belum">Belum Selesai</string>
+    <string name="filter_selesai">Selesai</string>
+    <string name="filter_hari_ini">Hari Ini</string>
+    <string name="empty_title">Belum Ada Aktivitas</string>
+    <string name="empty_desc">Tekan tombol + untuk menambahkan aktivitas pertama Anda.</string>
+    <string name="empty_search_title">Aktivitas Tidak Ditemukan</string>
+    <string name="empty_search_desc">Coba kata kunci atau filter yang berbeda.</string>
+    <string name="tambah_aktivitas">Tambah Aktivitas</string>
+    <string name="edit_aktivitas">Edit Aktivitas</string>
+    <string name="hapus_aktivitas">Hapus Aktivitas</string>
+    <string name="konfirmasi_hapus">Yakin ingin menghapus aktivitas ini?</string>
+    <string name="konfirmasi_hapus_semua">Seluruh data aktivitas akan dihapus permanen. Lanjutkan?</string>
+    <string name="batal">Batal</string>
+    <string name="hapus">Hapus</string>
+    <string name="simpan">Simpan</string>
+    <string name="urungkan">URUNGKAN</string>
+    <string name="aktivitas_dihapus">Aktivitas dihapus</string>
+    <string name="aktivitas_disimpan">Aktivitas berhasil disimpan</string>
+    <string name="aktivitas_diperbarui">Aktivitas berhasil diperbarui</string>
+
+    <!-- Form -->
+    <string name="label_judul">Judul Aktivitas</string>
+    <string name="label_deskripsi">Deskripsi</string>
+    <string name="label_tanggal">Tanggal</string>
+    <string name="label_jam">Jam</string>
+    <string name="label_kategori">Kategori</string>
+    <string name="label_prioritas">Prioritas</string>
+    <string name="label_reminder">Pengingat Aktivitas</string>
+    <string name="label_reminder_desc">Kirim notifikasi pada tanggal &amp; jam aktivitas</string>
+    <string name="error_judul_kosong">Judul aktivitas wajib diisi</string>
+    <string name="error_tanggal_kosong">Tanggal aktivitas wajib dipilih</string>
+
+    <!-- Pengaturan -->
+    <string name="title_pengaturan">Pengaturan</string>
+    <string name="section_profil">Profil Pengguna</string>
+    <string name="label_nama_pengguna">Nama Pengguna</string>
+    <string name="btn_simpan_profil">Simpan Profil</string>
+    <string name="section_notifikasi">Notifikasi</string>
+    <string name="label_aktifkan_notifikasi">Aktifkan Notifikasi</string>
+    <string name="label_aktifkan_notifikasi_desc">Terima pengingat aktivitas dan hasil sinkronisasi</string>
+    <string name="label_suara">Getar &amp; Suara</string>
+    <string name="label_suara_desc">Bunyikan notifikasi saat pengingat tiba</string>
+    <string name="section_tampilan">Tampilan</string>
+    <string name="label_dark_mode">Mode Gelap</string>
+    <string name="label_dark_mode_desc">Gunakan tema gelap untuk kenyamanan mata</string>
+    <string name="section_data">Data</string>
+    <string name="label_sinkronisasi">Sinkronisasi Data</string>
+    <string name="label_sinkronisasi_desc">Jalankan background task sinkronisasi</string>
+    <string name="label_hapus_semua">Hapus Semua Aktivitas</string>
+    <string name="label_hapus_semua_desc">Kosongkan seluruh data Room Database</string>
+    <string name="section_lainnya">Lainnya</string>
+    <string name="label_tentang_aplikasi">Tentang Aplikasi</string>
+    <string name="label_versi">Versi 1.0.0</string>
+    <string name="pengaturan_tersimpan">Pengaturan tersimpan</string>
+    <string name="profil_tersimpan">Profil berhasil disimpan</string>
+
+    <!-- Background Task -->
+    <string name="title_sinkronisasi">Sinkronisasi Data</string>
+    <string name="sync_running">Sinkronisasi sedang berjalan…</string>
+    <string name="sync_sub">Mohon tunggu beberapa saat</string>
+    <string name="sync_idle">Siap melakukan sinkronisasi</string>
+    <string name="sync_done">Sinkronisasi selesai</string>
+    <string name="sync_cancelled">Sinkronisasi dibatalkan</string>
+    <string name="btn_batalkan">BATALKAN</string>
+    <string name="btn_mulai_sync">MULAI SINKRONISASI</string>
+    <string name="btn_selesai">SELESAI</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_sync_title">Sinkronisasi Berhasil</string>
+    <string name="notif_sync_body">Semua aktivitas berhasil diperbarui.</string>
+    <string name="notif_channel_sync">Notifikasi Sinkronisasi</string>
+    <string name="notif_channel_sync_desc">Pemberitahuan hasil sinkronisasi data aktivitas</string>
+    <string name="notif_channel_reminder">Pengingat Aktivitas</string>
+    <string name="notif_channel_reminder_desc">Pengingat pada tanggal dan jam aktivitas</string>
+    <string name="notif_reminder_title">Pengingat Aktivitas</string>
+    <string name="notif_disabled_warning">Notifikasi sedang dinonaktifkan pada halaman Pengaturan</string>
+    <string name="permission_notif_denied">Izin notifikasi ditolak. Notifikasi tidak akan tampil.</string>
+
+    <!-- Tentang -->
+    <string name="title_tentang">Tentang Aplikasi</string>
+    <string name="about_desc">Task Reminder UNSIA adalah aplikasi pencatat aktivitas harian yang dilengkapi pengingat otomatis, statistik penyelesaian tugas, serta sinkronisasi data di latar belakang. Seluruh data aktivitas disimpan secara lokal menggunakan Room Database, sedangkan pengaturan aplikasi disimpan menggunakan Shared Preferences.</string>
+    <string name="about_fitur">Fitur Utama</string>
+    <string name="about_teknologi">Teknologi yang Digunakan</string>
+    <string name="about_identitas">Identitas Pembuat</string>
+
+    <!-- Umum -->
+    <string name="content_desc_logo">Logo Universitas Siber Asia</string>
+    <string name="kembali">Kembali</string>
+</resources>
